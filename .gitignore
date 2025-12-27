@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+# Except .md files
+!*.md
+!**/*.md
+
+# Keep .gitignore itself
+!.gitignore
+
+# Keep directory structure
+!formats/
